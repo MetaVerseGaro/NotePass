@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notepass"
+version = "0.2.0"
+description = "Project-scoped knowledge, corrections and task continuity for AI assistants"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+notepass = "notepass.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+notepass = ["sample/shared/guide.md", "sample/projects/orchard/launch.md", "sample/projects/harbor/launch.md"]
